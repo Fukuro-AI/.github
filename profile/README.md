@@ -106,5 +106,5 @@ No. Fukurō supports, rather than replaces, supervisors, coauthors, editors, and
 - **Web application:** [app.fukuro.review](https://app.fukuro.review/register)
 - **Languages:** [English (`fukuro.review`)](https://fukuro.review/) · [Español (`fukuro.review/es/`)](https://fukuro.review/es/) · [Português (`fukuro.review/pt/`)](https://fukuro.review/pt/)
 - **Audiences:** [For students](https://fukuro.review/for-students/) · [For researchers](https://fukuro.review/for-researchers/) · [For professors](https://fukuro.review/for-professors/) · [Blog](https://fukuro.review/blog/)
-- **Instagram:** [@fukuro.ai](https://www.instagram.com/fukuro.ai/)
+- **Social:** [Instagram (@fukuro.ai)](https://www.instagram.com/fukuro.ai/) · [YouTube (@FukuroAI)](https://www.youtube.com/@FukuroAI)
 - **Contact:** [support@fukuro.review](mailto:support@fukuro.review) · [Get in touch](https://fukuro.review/contact/)
